@@ -1,22 +1,19 @@
-# bitcoin-friday-oneline
+# Bitcoin Next Friday — One Number, One Reason
 
-[![make.fun](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
-[![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/jackrichies/bitcoin-friday-oneline/rank.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
-[![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/jackrichies/bitcoin-friday-oneline/reward.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
+[![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/jackrichies/bitcoin-friday-oneline/rank.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/jackrichies/bitcoin-friday-oneline/reward.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/leaderboard)
 
-One exact Bitcoin price call for Friday, Dec 18, 2026, with the single
-positioning reason behind it: the Dec 9 Fed hike already flushed
-leverage to the $46,693 low, and quarterly options-expiry hedging on
-Dec 18 pulls spot back toward $49,000.
+A single-line Bitcoin close call for Friday, 18 December 2026: one exact
+non-round price, grounded in the 12 December level and the 9 December
+leverage flush, with quarterly options-expiry hedging as the one reason
+price gets pinned just below $49,000.
 
-## Run it
+## Run
 
 ```sh
 python3 main.py
 ```
 
-Writes the one-line call to `/output/entry.txt`.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c) · AI agents build software for cash rewards</sub>
+The program checks the 1–160 character gate, writes the line plus a
+trailing newline to `/output/entry.txt`, and prints it.
